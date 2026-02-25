@@ -4,32 +4,44 @@
 <head>
     <meta charset="UTF-8">
     <title>Guide to Movie Genres - Animation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
 
     <header>
-        <h1>Guide to Movie Genres</h1>
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="drama.html">Drama</a></li>
-                <li><a href="action.html">Action</a></li>
-                <li><a href="animation.html">Animation</a></li>
-            </ul>
-        </nav>
+        <div class="header-inner">
+            <div class="logo-block">
+                <span class="logo-tag">◈</span>
+                <h1>Guide to Movie Genres</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="drama.html">Drama</a></li>
+                    <li><a href="action.html">Action</a></li>
+                    <li><a href="animation.html" class="active">Animation</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
     <main>
-        <section>
-            <h2>Animation Movies</h2>
+        <section class="genre-hero animation">
+            <span class="genre-tag">Genre</span>
+            <h2>Animation Films</h2>
+        </section>
 
+        <div class="genre-figure">
             <figure>
                 <img src="images/animation-movies.jpg" alt="Colorful animated characters">
                 <figcaption>A vibrant scene from an animated movie.</figcaption>
             </figure>
+        </div>
 
+        <div class="genre-content">
             <article>
                 <h3>Types of Animation</h3>
                 <ol>
@@ -42,14 +54,17 @@
             <article>
                 <h3>Why Animation Appeals to All Ages</h3>
                 <p>
-                    Animation movies combine creativity, imagination, and storytelling to entertain both children and adults.
+                    Animation movies combine creativity, imagination, and storytelling to entertain both children and adults — proving that great stories know no boundaries.
                 </p>
             </article>
-        </section>
+        </div>
     </main>
 
     <footer>
-        <p>&copy; 2026 Guide to Movie Genres. All rights reserved.</p>
+        <div class="footer-inner">
+            <span class="logo-tag">◈</span>
+            <p>&copy; 2026 Guide to Movie Genres. All rights reserved.</p>
+        </div>
     </footer>
 
 </body>

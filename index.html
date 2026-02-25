@@ -4,60 +4,84 @@
 <head>
     <meta charset="UTF-8">
     <title>Guide to Movie Genres - Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
 
     <header>
-        <h1>Guide to Movie Genres</h1>
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="drama.html">Drama</a></li>
-                <li><a href="action.html">Action</a></li>
-                <li><a href="animation.html">Animation</a></li>
-            </ul>
-        </nav>
+        <div class="header-inner">
+            <div class="logo-block">
+                <span class="logo-tag">◈</span>
+                <h1>Guide to Movie Genres</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="drama.html">Drama</a></li>
+                    <li><a href="action.html">Action</a></li>
+                    <li><a href="animation.html">Animation</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
     <main>
-        <section>
-            <h2>Welcome</h2>
-            <p>
-                Welcome to the Guide to Movie Genres. This website explores different types of movies and what makes each genre unique and exciting.
-            </p>
+        <section class="hero">
+            <div class="hero-text">
+                <p class="hero-label">Your cinematic companion</p>
+                <h2>Explore the Art<br><em>of Storytelling</em></h2>
+                <p class="hero-sub">Discover what makes each genre unforgettable — from the quiet power of Drama to the pulse-pounding rush of Action.</p>
+            </div>
+            <div class="hero-deco">
+                <div class="film-strip">
+                    <span></span><span></span><span></span><span></span><span></span>
+                </div>
+            </div>
         </section>
 
-        <section>
-            <h2>Explore Movie Genres</h2>
+        <section class="genres-grid">
+            <h2 class="section-title">Explore Genres</h2>
+            <div class="cards">
 
-            <article>
-                <h3>Drama</h3>
-                <p>
-                    Drama films focus on emotional storytelling and realistic characters.
-                </p>
-            </article>
+                <article class="card card--drama">
+                    <div class="card-number">01</div>
+                    <div class="card-content">
+                        <h3>Drama</h3>
+                        <p>Emotional storytelling and realistic characters that mirror the human experience at its most raw and honest.</p>
+                        <a href="drama.html" class="card-link">Explore Drama →</a>
+                    </div>
+                </article>
 
-            <article>
-                <h3>Action</h3>
-                <p>
-                    Action films are fast-paced and filled with thrilling sequences.
-                </p>
-            </article>
+                <article class="card card--action">
+                    <div class="card-number">02</div>
+                    <div class="card-content">
+                        <h3>Action</h3>
+                        <p>Fast-paced and filled with thrilling sequences that keep audiences locked to the edge of their seats.</p>
+                        <a href="action.html" class="card-link">Explore Action →</a>
+                    </div>
+                </article>
 
-            <article>
-                <h3>Animation</h3>
-                <p>
-                    Animation films use creative visuals to tell imaginative stories.
-                </p>
-            </article>
+                <article class="card card--animation">
+                    <div class="card-number">03</div>
+                    <div class="card-content">
+                        <h3>Animation</h3>
+                        <p>Creative visuals and boundless imagination come together to tell stories that transcend age and time.</p>
+                        <a href="animation.html" class="card-link">Explore Animation →</a>
+                    </div>
+                </article>
 
+            </div>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2026 Guide to Movie Genres. All rights reserved.</p>
+        <div class="footer-inner">
+            <span class="logo-tag">◈</span>
+            <p>&copy; 2026 Guide to Movie Genres. All rights reserved.</p>
+        </div>
     </footer>
 
 </body>

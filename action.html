@@ -4,52 +4,68 @@
 <head>
     <meta charset="UTF-8">
     <title>Guide to Movie Genres - Action</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
 
     <header>
-        <h1>Guide to Movie Genres</h1>
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="drama.html">Drama</a></li>
-                <li><a href="action.html">Action</a></li>
-                <li><a href="animation.html">Animation</a></li>
-            </ul>
-        </nav>
+        <div class="header-inner">
+            <div class="logo-block">
+                <span class="logo-tag">◈</span>
+                <h1>Guide to Movie Genres</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="drama.html">Drama</a></li>
+                    <li><a href="action.html" class="active">Action</a></li>
+                    <li><a href="animation.html">Animation</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
     <main>
-        <section>
-            <h2>Action Movies</h2>
+        <section class="genre-hero action">
+            <span class="genre-tag">Genre</span>
+            <h2>Action Films</h2>
+        </section>
 
+        <div class="genre-figure">
             <figure>
                 <img src="images/action-movies.jpg" alt="An action hero in an intense scene">
                 <figcaption>A high-intensity moment in an action film.</figcaption>
             </figure>
+        </div>
 
+        <div class="genre-content">
             <article>
                 <h3>Common Features</h3>
                 <ul>
                     <li>Fight scenes</li>
                     <li>Car chases</li>
                     <li>Explosions</li>
+                    <li>High-stakes conflict</li>
                 </ul>
             </article>
 
             <article>
                 <h3>Why Action Movies Are Popular</h3>
                 <p>
-                    Action movies keep audiences entertained with excitement, suspense, and adrenaline-filled sequences.
+                    Action movies keep audiences entertained with excitement, suspense, and adrenaline-filled sequences that provide an unmatched sense of thrill and escapism.
                 </p>
             </article>
-        </section>
+        </div>
     </main>
 
     <footer>
-        <p>&copy; 2026 Guide to Movie Genres. All rights reserved.</p>
+        <div class="footer-inner">
+            <span class="logo-tag">◈</span>
+            <p>&copy; 2026 Guide to Movie Genres. All rights reserved.</p>
+        </div>
     </footer>
 
 </body>
