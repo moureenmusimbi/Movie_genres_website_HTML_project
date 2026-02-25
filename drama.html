@@ -1,73 +1,283 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Guide to Movie Genres - Drama</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
-</head>
-
-<body>
-
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
     <header>
-        <div class="header-inner">
-            <div class="logo-block">
-                <span class="logo-tag">◈</span>
-                <h1>Guide to Movie Genres</h1>
-            </div>
-            <nav>
-                <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="drama.html" class="active">Drama</a></li>
-                    <li><a href="action.html">Action</a></li>
-                    <li><a href="animation.html">Animation</a></li>
-                </ul>
-            </nav>
+      <div class="header-inner">
+        <div class="logo-block">
+          <span class="logo-tag">◈</span>
+          <h1>Guide to Movie Genres</h1>
         </div>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="drama.html" class="active">Drama</a></li>
+            <li><a href="action.html">Action</a></li>
+            <li><a href="animation.html">Animation</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
 
     <main>
-        <section class="genre-hero drama">
-            <span class="genre-tag">Genre</span>
-            <h2>Drama Films</h2>
-        </section>
+      <section class="genre-hero drama">
+        <span class="genre-tag">Genre</span>
+        <h2>Drama Films</h2>
+        <p class="genre-intro">
+          Drama films focus on emotional storytelling, realistic characters, and
+          the full range of human experience. They challenge audiences to
+          reflect, empathize, and feel deeply.
+        </p>
+      </section>
 
-        <div class="genre-figure">
-            <figure>
-                <img src="images/drama-movies.webp" alt="A powerful dramatic scene from a film">
-                <figcaption>An emotionally charged moment in a drama film.</figcaption>
-            </figure>
-        </div>
+      <section class="genre-figure-section">
+        <figure>
+          <img
+            src="images/drama-movies.webp"
+            alt="A powerful dramatic scene from a film"
+          />
+          <figcaption>
+            An emotionally charged moment in a drama film.
+          </figcaption>
+        </figure>
+      </section>
 
+      <section class="genre-info">
         <div class="genre-content">
-            <article>
-                <h3>Key Characteristics</h3>
-                <ul>
-                    <li>Realistic, relatable characters</li>
-                    <li>Emotionally driven narratives</li>
-                    <li>Conflict and personal growth</li>
-                    <li>Authentic dialogue</li>
-                </ul>
-            </article>
-
-            <article>
-                <h3>Why Drama Endures</h3>
-                <p>
-                    Drama films hold a mirror to the human condition — capturing joy, grief, love, and redemption with a depth that resonates long after the credits roll.
-                </p>
-            </article>
+          <article>
+            <h3>Key Characteristics</h3>
+            <ul>
+              <li>Realistic, relatable characters</li>
+              <li>Emotionally driven narratives</li>
+              <li>Conflict and personal growth</li>
+              <li>Authentic, nuanced dialogue</li>
+              <li>Strong focus on relationships</li>
+              <li>Themes of loss, redemption, and identity</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Why Drama Endures</h3>
+            <p>
+              Drama films hold a mirror to the human condition — capturing joy,
+              grief, love, and redemption with a depth that resonates long after
+              the credits roll. They invite audiences into lives different from
+              their own, building empathy and understanding through story.
+            </p>
+          </article>
         </div>
+      </section>
+
+      <section class="movies-section">
+        <h2 class="section-title">Notable Drama Films</h2>
+        <div class="movie-grid">
+          <article class="movie-card">
+            <figure class="movie-poster">
+              <img
+                src="images/shawshank-redemption.png"
+                alt="The Shawshank Redemption movie poster"
+                onerror="
+                  this.src =
+                    'https://placehold.co/300x440/1a1a22/c8a96e?text=The+Shawshank\nRedemption'
+                "
+              />
+            </figure>
+            <div class="movie-info">
+              <h3>The Shawshank Redemption</h3>
+              <p class="movie-meta">
+                <span class="year">1994</span> &bull; Dir. Frank Darabont
+              </p>
+              <p>
+                A wrongfully imprisoned banker forms an unlikely friendship with
+                a fellow inmate and holds onto hope across two decades behind
+                bars.
+              </p>
+            </div>
+          </article>
+
+          <article class="movie-card">
+            <figure class="movie-poster">
+              <img
+                src="images/schindlers-list.jpg"
+                alt="Schindler's List movie poster"
+                onerror="
+                  this.src =
+                    'https://placehold.co/300x440/1a1a22/c8a96e?text=Schindler%27s+List'
+                "
+              />
+            </figure>
+            <div class="movie-info">
+              <h3>Schindler's List</h3>
+              <p class="movie-meta">
+                <span class="year">1993</span> &bull; Dir. Steven Spielberg
+              </p>
+              <p>
+                Based on a true story, a German industrialist risks everything
+                to save over a thousand Jewish workers from the Holocaust.
+              </p>
+            </div>
+          </article>
+
+          <article class="movie-card">
+            <figure class="movie-poster">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNI2SBzYW95C8Wo7zYV3bzVzem58xPnUzsZGLsnLg17mSMgR574acQZpgNK7a5XeF3THjqgQ&s=10"
+                alt="Forrest Gump movie poster"
+                onerror="
+                  this.src =
+                    'https://placehold.co/300x440/1a1a22/c8a96e?text=Forrest+Gump'
+                "
+              />
+            </figure>
+            <div class="movie-info">
+              <h3>Forrest Gump</h3>
+              <p class="movie-meta">
+                <span class="year">1994</span> &bull; Dir. Robert Zemeckis
+              </p>
+              <p>
+                Through decades of American history, a kind-hearted man from
+                Alabama experiences extraordinary events while searching for the
+                woman he loves.
+              </p>
+            </div>
+          </article>
+
+          <article class="movie-card">
+            <figure class="movie-poster">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0rOWw-g-cmJStw9MEzT2fDc8njhzyOIWM-Bg3lwfQsvmLrH2-UUmvsl5VAIYC7i3Qf8yGYg&s=10"
+                alt="A Beautiful Mind movie poster"
+                onerror="
+                  this.src =
+                    'https://placehold.co/300x440/1a1a22/c8a96e?text=A+Beautiful+Mind'
+                "
+              />
+            </figure>
+            <div class="movie-info">
+              <h3>A Beautiful Mind</h3>
+              <p class="movie-meta">
+                <span class="year">2001</span> &bull; Dir. Ron Howard
+              </p>
+              <p>
+                The inspiring story of mathematician John Nash, whose brilliance
+                is challenged by a severe mental illness he must learn to live
+                with.
+              </p>
+            </div>
+          </article>
+
+          <article class="movie-card">
+            <figure class="movie-poster">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1b14j_pNz97epkA_HRRjzxhzjTeSujqd4HfzJw1YZO1SvsDJMUHL4UTn7nvGfRAJ6YxQPnw&s=10"
+                alt="12 Years a Slave movie poster"
+                onerror="
+                  this.src =
+                    'https://placehold.co/300x440/1a1a22/c8a96e?text=12+Years+a+Slave'
+                "
+              />
+            </figure>
+            <div class="movie-info">
+              <h3>12 Years a Slave</h3>
+              <p class="movie-meta">
+                <span class="year">2013</span> &bull; Dir. Steve McQueen
+              </p>
+              <p>
+                A free Black man in antebellum America is kidnapped and forced
+                into slavery, enduring years of brutality before his eventual
+                rescue.
+              </p>
+            </div>
+          </article>
+
+          <article class="movie-card">
+            <figure class="movie-poster">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0RFyexrxd9M5SR_BmOCYxyfeB-zArmyqTytDpdmfxRyaeIstlPUuAgdWnRhhPQ6De9Td6xg&s=10"
+                alt="Marriage Story movie poster"
+                onerror="
+                  this.src =
+                    'https://placehold.co/300x440/1a1a22/c8a96e?text=Marriage+Story'
+                "
+              />
+            </figure>
+            <div class="movie-info">
+              <h3>Marriage Story</h3>
+              <p class="movie-meta">
+                <span class="year">2019</span> &bull; Dir. Noah Baumbach
+              </p>
+              <p>
+                An intimate portrayal of a couple navigating a coast-to-coast
+                divorce and the toll it takes on everyone involved.
+              </p>
+            </div>
+          </article>
+
+          <article class="movie-card">
+            <figure class="movie-poster">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG4ngcb251BWcV9EGK9UK3iDsI1cefjllocQjRkJExV9v_MW7FIScJkWYVzlovKTronoAu7g&s=10"
+                alt="Good Will Hunting movie poster"
+                onerror="
+                  this.src =
+                    'https://placehold.co/300x440/1a1a22/c8a96e?text=Good+Will+Hunting'
+                "
+              />
+            </figure>
+            <div class="movie-info">
+              <h3>Good Will Hunting</h3>
+              <p class="movie-meta">
+                <span class="year">1997</span> &bull; Dir. Gus Van Sant
+              </p>
+              <p>
+                A janitor at MIT possesses a genius-level intellect but
+                struggles with his past — until a compassionate therapist helps
+                him find direction.
+              </p>
+            </div>
+          </article>
+
+          <article class="movie-card">
+            <figure class="movie-poster">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW5mDPXOgS6E_2LJECbHxPT1x6s9Dv__YWcdkPw4Qr7lJ3QK3D7TXko5fj_D9ng1ka1prv&s=10"
+                alt="The Pursuit of Happyness movie poster"
+                onerror="
+                  this.src =
+                    'https://placehold.co/300x440/1a1a22/c8a96e?text=The+Pursuit+of\nHappyness'
+                "
+              />
+            </figure>
+            <div class="movie-info">
+              <h3>The Pursuit of Happyness</h3>
+              <p class="movie-meta">
+                <span class="year">2006</span> &bull; Dir. Gabriele Muccino
+              </p>
+              <p>
+                A struggling salesman raises his young son while fighting
+                homelessness, determined to build a better life through an
+                unpaid internship.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
     </main>
 
     <footer>
-        <div class="footer-inner">
-            <span class="logo-tag">◈</span>
-            <p>&copy; 2026 Guide to Movie Genres. All rights reserved.</p>
-        </div>
+      <div class="footer-inner">
+        <span class="logo-tag">◈</span>
+        <p>&copy; 2026 Guide to Movie Genres. All rights reserved.</p>
+      </div>
     </footer>
-
-</body>
-
+  </body>
 </html>
