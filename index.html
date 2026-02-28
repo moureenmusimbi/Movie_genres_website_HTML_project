@@ -3,248 +3,224 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Guide to Movie Genres - Home</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap"
-      rel="stylesheet"
-    />
+    <title>A Guide to Movie Genres</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <header>
-      <div class="header-inner">
-        <div class="logo-block">
-          <span class="logo-tag">◈</span>
-
-          <a href="index.html" class="active">
-            <h1>Guide to Movie Genres</h1>
-          </a>
-        </div>
-        <nav>
-          <ul>
-            <li><a href="index.html" class="active">Home</a></li>
-            <li><a href="drama.html">Drama</a></li>
-            <li><a href="action.html">Action</a></li>
-            <li><a href="animation.html">Animation</a></li>
-          </ul>
-        </nav>
-      </div>
+      <h1>A Guide to Movie Genres</h1>
+      <p class="tagline">Explore endless worlds, one genre at a time!</p>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="drama.html">Drama</a></li>
+          <li><a href="action.html">Action</a></li>
+          <li><a href="animated.html">Animated</a></li>
+        </ul>
+      </nav>
     </header>
 
+    <div class="hero">
+      <p class="hero-eyebrow">Film Guide</p>
+      <h2>Explore <em>Endless</em> Worlds</h2>
+      <p class="hero-tagline">
+        One genre at a time — your definitive guide to the stories that move us.
+      </p>
+    </div>
+
     <main>
-      <section class="hero">
-        <div class="hero-text">
-          <p class="hero-label">Your cinematic companion</p>
-          <h2>Explore the Art<br /><em>of Storytelling</em></h2>
-          <p class="hero-sub">
-            Discover what makes each genre unforgettable — from the quiet power
-            of Drama to the pulse-pounding rush of Action.
-          </p>
-        </div>
-        <div class="hero-deco">
-          <div class="film-strip">
-            <span></span><span></span><span></span><span></span><span></span>
+      <section aria-labelledby="what-are-genres">
+        <h2 id="what-are-genres">What are Movie Genres?</h2>
+        <div class="intro-grid">
+          <div class="intro-text">
+            <p>
+              Movie genres encompass distinct categories that classify films
+              based on various elements such as tone, theme, plot, characters,
+              and mood. These classifications serve to categorize movies into
+              specific groups. Additionally, within the realm of movie genres,
+              there exist sub-genres, which represent smaller, more specialized
+              categories formed through the fusion of two distinct genres. Movie
+              genres and sub-genres mutually impact and shape one another.
+            </p>
+            <p>
+              Several factors contribute to the definition of movie genres,
+              foremost among them being the ability to delineate a particular
+              style of entertainment. Furthermore, movie genres possess the
+              power to influence the emergence and development of sub-genres, as
+              well as the potential to merge with other genres to create hybrid
+              classifications.
+            </p>
+            <p>
+              Let's take a closer look at some of the more popular movie genres
+              today.
+            </p>
           </div>
+          <figure>
+            <img
+              src="/images/movies.avif"
+              alt="Infographic showing the popularity of film genres over the past 100 years"
+            />
+            <figcaption>
+              Infographic of the popularity in film genres from the past 100
+              years.
+            </figcaption>
+          </figure>
         </div>
       </section>
 
-      <section class="genres-overview">
-        <h2 class="section-title">Explore Genres</h2>
-        <div class="cards">
-          <article class="card card--drama">
-            <div class="card-number">01</div>
-            <div class="card-content">
-              <h3>Drama</h3>
+      <section aria-labelledby="genre-highlights">
+        <h2 id="genre-highlights">Popular Movie Genres</h2>
+        <p class="section-intro">
+          Dive into the genres that have defined cinema for generations.
+        </p>
+
+        <div class="genre-grid">
+          <article class="genre-card" aria-labelledby="drama-preview">
+            <div class="genre-card-img">
+              <img
+                src="/images/sisters.avif"
+                alt="A group of women standing together in a dramatic scene"
+              />
+            </div>
+            <div class="genre-card-body">
+              <h3 id="drama-preview">Drama</h3>
               <p>
-                Emotional storytelling and realistic characters that mirror the
-                human experience at its most raw and honest.
+                A crucial element of a drama film lies in its abundance of
+                conflicts and high stakes. The genre thrives on a plot that
+                propels the narrative forward, with each character playing a
+                significant role in advancing the story.
               </p>
-              <a href="drama.html" class="card-link">Explore Drama →</a>
+              <a href="drama.html" class="cta-link">Explore Drama</a>
             </div>
           </article>
 
-          <article class="card card--action">
-            <div class="card-number">02</div>
-            <div class="card-content">
-              <h3>Action</h3>
+          <article class="genre-card" aria-labelledby="action-preview">
+            <div class="genre-card-img">
+              <img
+                src="/images/action-movie.avif"
+                alt="A person in a hat standing next to a gold statue in an action scene"
+              />
+            </div>
+            <div class="genre-card-body">
+              <h3 id="action-preview">Action</h3>
               <p>
-                Fast-paced and filled with thrilling sequences that keep
-                audiences locked to the edge of their seats.
+                When contemplating movie genres, action invariably emerges as
+                one of the primary categories that springs to mind — holding a
+                significant position among the earliest established genres.
               </p>
-              <a href="action.html" class="card-link">Explore Action →</a>
+              <a href="action.html" class="cta-link">Explore Action</a>
             </div>
           </article>
 
-          <article class="card card--animation">
-            <div class="card-number">03</div>
-            <div class="card-content">
-              <h3>Animation</h3>
+          <article class="genre-card" aria-labelledby="animated-preview">
+            <div class="genre-card-img">
+              <img
+                src="/images/animation.avif"
+                alt="A cartoon horse character from an animated film"
+              />
+            </div>
+            <div class="genre-card-body">
+              <h3 id="animated-preview">Animated</h3>
               <p>
-                Creative visuals and boundless imagination come together to tell
-                stories that transcend age and time.
+                Animation movies offer a remarkable level of creativity and
+                imagination, transporting audiences to extraordinary and vibrant
+                settings that may be impossible to capture through live-action
+                alone.
               </p>
-              <a href="animation.html" class="card-link">Explore Animation →</a>
+              <a href="animated.html" class="cta-link">Explore Animated</a>
             </div>
           </article>
         </div>
       </section>
 
-      <section class="featured-section">
-        <h2 class="section-title">Featured Movies Across Genres</h2>
-        <div class="movie-grid">
-          <article class="movie-card">
-            <figure class="movie-poster">
-              <img
-                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4HfK8vvdtiNty9d6Gu0Da_BHCGJWlbl2M-Q&s"
-                alt="The Shawshank Redemption movie poster"
-                onerror="
-                  this.src =
-                    'https://placehold.co/300x440/1a1a22/c8a96e?text=The+Shawshank\nRedemption'
-                "
-              />
-            </figure>
-            <div class="movie-info">
-              <h3>The Shawshank Redemption</h3>
-              <p class="movie-meta">
-                <span class="genre-badge drama-badge">Drama</span> &bull;
-                <span class="year">1994</span>
-              </p>
-              <p>
-                A wrongfully imprisoned man forms an unlikely friendship and
-                holds onto hope inside a harsh prison.
-              </p>
-            </div>
-          </article>
+      <section aria-labelledby="top-genres">
+        <h2 id="top-genres">Top Movie Genres</h2>
+        <p class="section-intro">
+          Our research covers 9 genres across regions — here is the global
+          ranking.
+        </p>
 
-          <article class="movie-card">
-            <figure class="movie-poster">
-              <img
-                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgMtkGBfHb06Qfe-eI5WYVbzMZ18yHhdowsA&s"
-                alt="The Dark Knight movie poster"
-                onerror="
-                  this.src =
-                    'https://placehold.co/300x440/1a1a22/e05a4b?text=The+Dark+Knight'
-                "
-              />
-            </figure>
-            <div class="movie-info">
-              <h3>The Dark Knight</h3>
-              <p class="movie-meta">
-                <span class="genre-badge action-badge">Action</span> &bull;
-                <span class="year">2008</span>
-              </p>
-              <p>
-                Batman faces the chaos unleashed by the Joker in a gripping
-                battle for the soul of Gotham City.
-              </p>
-            </div>
-          </article>
-
-          <article class="movie-card">
-            <figure class="movie-poster">
-              <img
-                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLjkFIaR2x3BF__b6d2_vsfpeXOO_HeFwVLg&s"
-                alt="Spirited Away movie poster"
-                onerror="
-                  this.src =
-                    'https://placehold.co/300x440/1a1a22/2abc96?text=Spirited+Away'
-                "
-              />
-            </figure>
-            <div class="movie-info">
-              <h3>Spirited Away</h3>
-              <p class="movie-meta">
-                <span class="genre-badge animation-badge">Animation</span>
-                &bull; <span class="year">2001</span>
-              </p>
-              <p>
-                A young girl stumbles into a magical spirit world and must find
-                her way back to her family.
-              </p>
-            </div>
-          </article>
-
-          <article class="movie-card">
-            <figure class="movie-poster">
-              <img
-                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhoYNxVwrC7XuwQzBZbbpoMwjjad51GahdVA&s"
-                alt="Schindler's List movie poster"
-                onerror="
-                  this.src =
-                    'https://placehold.co/300x440/1a1a22/c8a96e?text=Schindler%27s+List'
-                "
-              />
-            </figure>
-            <div class="movie-info">
-              <h3>Schindler's List</h3>
-              <p class="movie-meta">
-                <span class="genre-badge drama-badge">Drama</span> &bull;
-                <span class="year">1993</span>
-              </p>
-              <p>
-                The true story of a businessman who saves over a thousand Jewish
-                lives during the Holocaust.
-              </p>
-            </div>
-          </article>
-
-          <article class="movie-card">
-            <figure class="movie-poster">
-              <img
-                src="https://m.media-amazon.com/images/M/MV5BZDRkODJhOTgtOTc1OC00NTgzLTk4NjItNDgxZDY4YjlmNDY2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
-                alt="Mad Max: Fury Road movie poster"
-                onerror="
-                  this.src =
-                    'https://placehold.co/300x440/1a1a22/e05a4b?text=Mad+Max%3A+Fury+Road'
-                "
-              />
-            </figure>
-            <div class="movie-info">
-              <h3>Mad Max: Fury Road</h3>
-              <p class="movie-meta">
-                <span class="genre-badge action-badge">Action</span> &bull;
-                <span class="year">2015</span>
-              </p>
-              <p>
-                A post-apocalyptic chase across a wasteland as survivors fight
-                for freedom against a ruthless warlord.
-              </p>
-            </div>
-          </article>
-
-          <article class="movie-card">
-            <figure class="movie-poster">
-              <img
-                src="https://images.moviesanywhere.com/c07276e9473360730fdbc94baebc4236/4692c964-61ba-486d-9c77-939dbfba2f07.jpg?h=375&resize=fit&w=250"
-                alt="The Lion King movie poster"
-                onerror="
-                  this.src =
-                    'https://placehold.co/300x440/1a1a22/2abc96?text=The+Lion+King'
-                "
-              />
-            </figure>
-            <div class="movie-info">
-              <h3>The Lion King</h3>
-              <p class="movie-meta">
-                <span class="genre-badge animation-badge">Animation</span>
-                &bull; <span class="year">1994</span>
-              </p>
-              <p>
-                A young lion prince flees his kingdom only to return and reclaim
-                his destiny as the rightful king.
-              </p>
-            </div>
-          </article>
+        <div class="ranking-resources">
+          <div>
+            <h3>Global Rankings</h3>
+            <p>
+              Specific regions have niche favorites depending on unique cultural
+              preferences. Canada has a fondness for Westerns, while fantasy
+              movies ranked highest in Israel.
+            </p>
+            <ol class="genre-ranking">
+              <li>Drama</li>
+              <li>Action</li>
+              <li>Animated</li>
+              <li>Comedy</li>
+              <li>Thriller / Suspense</li>
+              <li>Sci-Fi</li>
+              <li>Fantasy</li>
+              <li>Horror</li>
+              <li>Western</li>
+            </ol>
+          </div>
+          <div>
+            <h3>Additional Resources</h3>
+            <p>Read more about movies and film from trusted sources.</p>
+            <ul class="resource-links">
+              <li>
+                <a
+                  href="https://www.timeout.com/movies"
+                  target="_blank"
+                  rel="noopener"
+                  >TimeOut</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://nofilmschool.com/"
+                  target="_blank"
+                  rel="noopener"
+                  >No Film School</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.rottentomatoes.com/"
+                  target="_blank"
+                  rel="noopener"
+                  >Rotten Tomatoes</a
+                >
+              </li>
+            </ul>
+          </div>
         </div>
       </section>
     </main>
 
     <footer>
-      <div class="footer-inner">
-        <span class="logo-tag">◈</span>
-        <p>&copy; 2026 Guide to Movie Genres. All rights reserved.</p>
-      </div>
+      <section aria-label="Social media links">
+        <h2>Find Us on Social Media</h2>
+        <ul class="social-icons">
+          <li>
+            <a href="#" aria-label="Social media platform 1"
+              ><img src="./images/X.svg" alt="Social media icon 1"
+            /></a>
+          </li>
+          <li>
+            <a href="#" aria-label="Social media platform 2"
+              ><img src="/images/facebook.svg" alt="Social media icon 2"
+            /></a>
+          </li>
+          <li>
+            <a href="#" aria-label="Social media platform 3"
+              ><img src="/images/pinterest.svg" alt="Social media icon 3"
+            /></a>
+          </li>
+          <li>
+            <a href="#" aria-label="Social media platform 4"
+              ><img src="/images/YouTube.svg" alt="Social media icon 4"
+            /></a>
+          </li>
+        </ul>
+      </section>
+      <p>This website was created for academic purposes only. &copy; 2025</p>
     </footer>
   </body>
 </html>

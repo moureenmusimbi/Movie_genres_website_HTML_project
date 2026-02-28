@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Animated – A Guide to Movie Genres</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>A Guide to Movie Genres</h1>
+      <p class="tagline">Explore endless worlds, one genre at a time!</p>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="drama.html">Drama</a></li>
+          <li><a href="action.html">Action</a></li>
+          <li><a href="animated.html" aria-current="page">Animated</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="page-hero">
+      <p class="page-label">Genre Guide</p>
+      <h2>Animated</h2>
+      <p>
+        One of the most diverse and imaginative genres in cinema — bringing
+        stories to life through art, imagination, and creative world-building
+        for all ages.
+      </p>
+    </div>
+
+    <main>
+      <section aria-labelledby="animated-about">
+        <h2 id="animated-about">About the Genre</h2>
+        <p>
+          The animated genre brings stories to life through various animation
+          techniques. Animated films appeal to all ages, with a mix of heartfelt
+          storytelling, stunning visuals, and creative world-building.
+        </p>
+
+        <div class="animated-banner">
+          <img
+            src="images/lion-king.avif"
+            alt="A vibrant, colourful scene from an animated film featuring lively characters"
+          />
+        </div>
+      </section>
+
+      <section aria-labelledby="rate-review">
+        <h2 id="rate-review">Rate and Review Animated Movies</h2>
+        <p class="section-intro">
+          Seen something great lately? Share your thoughts with the community.
+        </p>
+
+        <div class="review-form-wrap">
+          <form action="#" method="post">
+            <div>
+              <label for="movie-title">Submit Movie Title</label>
+              <input
+                type="text"
+                id="movie-title"
+                name="movie-title"
+                placeholder="Enter a movie title"
+              />
+            </div>
+
+            <fieldset>
+              <legend>Rating (out of 3 stars)</legend>
+              <div class="radio-group">
+                <label
+                  ><input type="radio" name="rating" value="1" /> 1 star</label
+                >
+                <label
+                  ><input type="radio" name="rating" value="2" /> 2 stars</label
+                >
+                <label
+                  ><input type="radio" name="rating" value="3" /> 3 stars</label
+                >
+              </div>
+            </fieldset>
+
+            <div>
+              <label for="review">Leave a Review</label>
+              <textarea
+                id="review"
+                name="review"
+                rows="5"
+                placeholder="Write your review here..."
+              ></textarea>
+            </div>
+
+            <button type="submit">Submit Review</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <section aria-label="Social media links">
+        <h2>Find Us on Social Media</h2>
+        <ul class="social-icons">
+          <li>
+            <a href="#" aria-label="Social media platform 1"
+              ><img src="./images/X.svg" alt="Social media icon 1"
+            /></a>
+          </li>
+          <li>
+            <a href="#" aria-label="Social media platform 2"
+              ><img src="/images/facebook.svg" alt="Social media icon 2"
+            /></a>
+          </li>
+          <li>
+            <a href="#" aria-label="Social media platform 3"
+              ><img src="/images/pinterest.svg" alt="Social media icon 3"
+            /></a>
+          </li>
+          <li>
+            <a href="#" aria-label="Social media platform 4"
+              ><img src="/images/YouTube.svg" alt="Social media icon 4"
+            /></a>
+          </li>
+        </ul>
+      </section>
+      <p>This website was created for academic purposes only. &copy; 2025</p>
+    </footer>
+  </body>
+</html>
